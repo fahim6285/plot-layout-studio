@@ -109,6 +109,38 @@ td.n,th.n{text-align:right;font-family:var(--mono)}
   #panel{overflow:visible}
 }
 </style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@600;700&family=Libre+Franklin:wght@400;500;600&family=B612+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style id="identity">
+:root{--paper:#e7e1d3;--panel:#f5f1e8;--ink:#2b2b2b;--mute:#6f685c;--line:#cdc4b1;--accent:#c1272d;--accent-ink:#fff;--sheet:#faf7f0;--grid:#ece5d6;--gridM:#ddd3bf;--plot:#fffdf8;
+--good:#3f7d3a;--warn:#b7791f;--bad:#c1272d;--blue:#1f4e9c;--soft:#efe9dc;
+--display:'Josefin Sans','Arial Narrow',sans-serif;--body:'Libre Franklin',system-ui,sans-serif;--mono:'B612 Mono',ui-monospace,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#1d1c19;--panel:#25241f;--ink:#ece7da;--mute:#a59f90;--line:#3b3932;--accent:#ff6b5e;--accent-ink:#1a0806;--sheet:#1a1916;--grid:#26251f;--gridM:#33312a;--plot:#22211c;--good:#7fc47a;--warn:#e8b04a;--bad:#ff6b5e;--blue:#7fa6e8;--soft:#2b2a24;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#1d1c19;--panel:#25241f;--ink:#ece7da;--mute:#a59f90;--line:#3b3932;--accent:#ff6b5e;--accent-ink:#1a0806;--sheet:#1a1916;--grid:#26251f;--gridM:#33312a;--plot:#22211c;--good:#7fc47a;--warn:#e8b04a;--bad:#ff6b5e;--blue:#7fa6e8;--soft:#2b2a24;color-scheme:dark}
+main{grid-template-columns:minmax(0,1fr) 360px}
+#side{order:2;border-right:0;border-left:3px solid var(--ink)}
+#stage{order:1;box-shadow:inset 0 0 0 10px var(--paper),inset 0 0 0 11px var(--ink)}
+header{background:var(--paper);border-bottom:3px solid var(--ink)}
+h1{font:700 22px/1 var(--display);letter-spacing:.14em}
+h1 span{color:var(--blue)}
+.grp>label{font-family:var(--display);font-weight:700;letter-spacing:.12em}
+select,input[type=number],input[type=text],textarea,button{border-radius:0}
+select,input[type=number],input[type=text]{background:transparent;border:0;border-bottom:1.5px solid var(--mute)}
+button{background:transparent;border:1.5px solid var(--ink)}
+button.pri{box-shadow:2px 2px 0 var(--ink)}
+#tabs{background:var(--paper)}
+#tabs button{font:700 12px var(--display);letter-spacing:.1em;text-transform:uppercase;border-bottom-width:3px}
+#tabs button.act{color:var(--accent)}
+h3{font:700 13px var(--display);letter-spacing:.16em;color:var(--blue)}
+h3::after{height:0;border-top:1px dashed var(--mute);background:none}
+.card,.kpi{border-radius:0;background:var(--panel)}
+.kpi{border-left-width:6px}
+.pill{border-radius:0}
+#float .hint{border-radius:0;font-family:var(--mono)}
+#float button,#zoom button{border-radius:0}
+#zoom button{border-radius:50%}
+#status{background:var(--ink);color:#d9d2c2;border-top:0}
+#status b{color:#fff}
+</style>
 </head>
 <body>
 <div id="app">
